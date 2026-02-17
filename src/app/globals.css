@@ -1,0 +1,45 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f8f6f2;
+  min-height: 100vh;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 480px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.wrapper.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.name-line {
+  display: block;
+}
+
+.input-field:focus {
+  border-color: #bba97c !important;
+  outline: none;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: #333 !important;
+}
+
+.thanks-in {
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
